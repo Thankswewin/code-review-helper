@@ -1,36 +1,40 @@
 # Code Review Helper
 
-🔍 **AI-powered code analysis and review suggestions**
+Demonstrates code-review feedback and suggested improvements using local demo logic.
 
-## Description
-The Code Review Helper analyzes pull requests, highlights risky changes, and suggests improvements for variable names, comments, and test coverage. Helps maintain code quality and consistency across teams.
+## Status
 
-## Features
-- 🎯 **Risk Detection**: Identifies potentially problematic code changes
-- 💡 **Smart Suggestions**: Recommends better variable names and documentation
-- 📋 **Test Coverage**: Suggests missing test cases
-- 🔍 **Best Practices**: Ensures coding standards are followed
-- ⚡ **Fast Analysis**: Quick automated review before human review
+**Browser-based portfolio demo.** The checked-in `script.js` uses local
+JavaScript, rules, templates or simulated responses. It does not call a hosted
+LLM API or run a trained local model.
 
-## What It Checks
-- Code complexity and readability
-- Variable and function naming conventions
-- Missing documentation and comments
-- Potential security issues
-- Test coverage gaps
-- Performance bottlenecks
+Generated suggestions are demonstration outputs and should be reviewed manually.
 
-## Technical Details
-- **Technology**: JavaScript, HTML/CSS, Code Analysis
-- **Architecture**: Browser-based with API integration
-- **AI Ready**: Compatible with GitHub API, GitLab API
+## Try It Locally
 
-## Getting Started
-```bash
-git clone https://github.com/Thankswewin/code-review-helper.git
-cd code-review-helper
-open index.html
-```
+1. Clone this repository.
+2. Open `index.html` in a modern browser.
+3. Use sample or non-sensitive inputs to explore the workflow.
+
+No npm or Python installation is required for this standalone demo.
+Some fonts or styles may load from external CDNs.
+
+## Repository Layout
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | Interface and page markup |
+| `script.js` | Local workflow and demonstration logic |
+| `style.css` | Styling |
+
+## Development
+
+A real model integration would be a separate implementation. Keep provider
+credentials on a backend, never in browser JavaScript, and add appropriate
+validation and tests before using the tool with customer data.
 
 ## Author
-**Philemon Ofotan** | GitHub: [@Thankswewin](https://github.com/Thankswewin) | Email: pheelymon@gmail.com
+
+[Philemon Ofotan](https://github.com/Thankswewin), founder of
+[Archyy Studio](https://archyy.live).
+
